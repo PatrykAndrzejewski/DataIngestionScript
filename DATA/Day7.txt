@@ -1,0 +1,9 @@
+temperatur = 14
+
+humidity = 71
+note= very sunny
+day = 7
+
+location = A
+
+forgs seen = 3

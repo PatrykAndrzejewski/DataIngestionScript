@@ -1,0 +1,8 @@
+forgs seen = 9
+day = 8
+
+temperatur = 10
+
+location = A
+
+humidity = 76

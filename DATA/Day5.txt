@@ -1,0 +1,7 @@
+forgs seen = 6
+
+temperatur = 11
+humidity = 76
+note =new location found
+location = C
+day = 5
