@@ -9,3 +9,4 @@ thank you very much
 
 -Patryk Andrzejewski G00475312@atu.ie
 This project was made for the extra 5 mark project in maths for ATU GAlway Dublin Road.
+Credit Atu and ReallivingLab
