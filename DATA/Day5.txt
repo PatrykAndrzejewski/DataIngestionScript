@@ -1,6 +1,6 @@
-forgs seen = 6
+frogs seen = 6
 
-temperatur = 11
+temperature = 11
 humidity = 76
 note =new location found
 location = C

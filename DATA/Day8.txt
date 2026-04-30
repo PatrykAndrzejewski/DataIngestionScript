@@ -1,7 +1,7 @@
-forgs seen = 9
+frogs seen = 9
 day = 8
 
-temperatur = 10
+temperature = 10
 
 location = A
 

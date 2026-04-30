@@ -1,5 +1,5 @@
-forgs seen = 12
-temperatur = 9
+frogs seen = 12
+temperature = 9
 day = 9
 humidity = 81
 

@@ -1,9 +1,9 @@
 note = raining
 location = B
-forgs seen = 11
+frogs seen = 11
 
 day = 6
 
 
 humidity = 88
-temperatur = 10
+temperature = 10

@@ -1,6 +1,6 @@
-forgs seen = 9
+frogs seen = 9
 humidity = 79
-temperatur = 9
+temperature = 9
 day = 4
 
 location = A
