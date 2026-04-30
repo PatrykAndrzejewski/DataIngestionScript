@@ -1,6 +1,6 @@
-frogs seen = 12
-humidity = 89
-temperature = 8
-day = 1
-note = raining
-location = A
+frogsSeen=12
+humidity=89
+temperature=8
+day=1
+note=raining
+location=A

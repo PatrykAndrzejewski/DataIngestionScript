@@ -1,7 +1,7 @@
-day = 2
-humidity = 76
-frogs seen = 7
+day=2
+humidity=76
+frogsSeen=7
 
-temperature = 12
+temperature=12
 
-location = B
+location=B

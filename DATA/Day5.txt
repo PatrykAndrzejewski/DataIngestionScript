@@ -1,7 +1,7 @@
-frogs seen = 6
+frogsSeen=6
 
-temperature = 11
-humidity = 76
-note =new location found
-location = C
-day = 5
+temperature=11
+humidity=76
+note=new location found
+location=C
+day=5

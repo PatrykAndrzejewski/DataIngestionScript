@@ -1,9 +1,9 @@
-temperature = 14
+temperature=14
 
-humidity = 71
-note= very sunny
-day = 7
+humidity=71
+note=very sunny
+day=7
 
-location = A
+location=A
 
-frogs seen = 3
+frogsSeen=3

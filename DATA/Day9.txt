@@ -1,8 +1,8 @@
-frogs seen = 12
-temperature = 9
-day = 9
-humidity = 81
+frogsSeen=12
+temperature=9
+day=9
+humidity=81
 
 
 
-location = B
+location=B
